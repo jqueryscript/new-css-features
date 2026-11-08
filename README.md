@@ -42,7 +42,14 @@ _This document is automatically generated weekly._
 
 - [<code>::-webkit-scrollbar</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::-webkit-scrollbar) (Chrome 2, Firefox 153, Safari 4)
 - [<code>:active-view-transition-type()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type) (Chrome 125, Firefox 147, Safari 18.2)
+- [<code>:buffering</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:buffering) (Chrome 158, Firefox 150, Safari 15.4)
+- [<code>:muted</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:muted) (Chrome 158, Firefox 150, Safari 15.4)
+- [<code>:paused</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:paused) (Chrome 158, Firefox 150, Safari 15.4)
 - [<code>:picture-in-picture</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:picture-in-picture) (Chrome 110, Firefox 153, Safari 13.1)
+- [<code>:playing</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:playing) (Chrome 158, Firefox 150, Safari 15.4)
+- [<code>:seeking</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:seeking) (Chrome 158, Firefox 150, Safari 15.4)
+- [<code>:stalled</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:stalled) (Chrome 158, Firefox 150, Safari 15.4)
+- [<code>:volume-locked</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:volume-locked) (Chrome 158, Firefox 150, Safari 15.4)
 
 ### types
 
@@ -365,6 +372,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total features tracked: 240
+Total features tracked: 247
 
-Last updated: 2026-11-01
+Last updated: 2026-11-08
