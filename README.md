@@ -32,6 +32,7 @@ _This document is automatically generated weekly._
 - [text-box](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box) (Chrome 133, Firefox 154, Safari 18.2)
 - [text-box-edge](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-edge) (Chrome 133, Firefox 154, Safari 18.2)
 - [text-box-trim](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-trim) (Chrome 133, Firefox 154, Safari 18.2)
+- [text-decoration-inset](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-inset) (Chrome 157, Firefox 146, Safari 27.3)
 - [timeline-scope](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-scope) (Chrome 116, Firefox 159, Safari 26)
 - [view-timeline](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline) (Chrome 115, Firefox 159, Safari 26)
 - [view-timeline-axis](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-axis) (Chrome 115, Firefox 159, Safari 26)
@@ -56,6 +57,7 @@ _This document is automatically generated weekly._
 - [<code>anchor()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/anchor) (Chrome 125, Firefox 147, Safari 26)
 - [<code>anchor-size()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/anchor-size) (Chrome 125, Firefox 147, Safari 26)
 - [<code>progress()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/progress) (Chrome 138, Firefox 155, Safari 26)
+- [<code>random()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/random) (Chrome 156, Firefox 161, Safari 26.2)
 - [<code>sibling-count()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sibling-count) (Chrome 138, Firefox 154, Safari 26.2)
 - [<code>sibling-index()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sibling-index) (Chrome 138, Firefox 154, Safari 26.2)
 - [<code>&lt;timeline-range-name&gt;</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/timeline-range-name) (Chrome 119, Firefox 159, Safari 26)
@@ -64,6 +66,7 @@ _This document is automatically generated weekly._
 
 ### properties
 
+- [hyphenate-limit-chars](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphenate-limit-chars) (Chrome 109, Firefox 137, Safari 27.3)
 - [math-shift](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/math-shift) (Chrome 109, Firefox 146, Safari 26.2)
 - [overflow-block](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-block) (Chrome 135, Firefox 69, Safari 26)
 - [overflow-inline](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-inline) (Chrome 135, Firefox 69, Safari 26)
@@ -372,6 +375,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total features tracked: 247
+Total features tracked: 250
 
-Last updated: 2026-11-08
+Last updated: 2026-11-15
