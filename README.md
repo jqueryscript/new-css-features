@@ -254,7 +254,6 @@ _This document is automatically generated weekly._
 
 ### selectors
 
-- [<code>::marker</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::marker) (Chrome 86, Firefox 68, Safari 11.1)
 - [<code>::part</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part) (Chrome 73, Firefox 72, Safari 13.1)
 
 ### types
@@ -375,6 +374,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total features tracked: 250
+Total features tracked: 249
 
-Last updated: 2026-11-15
+Last updated: 2026-11-22
