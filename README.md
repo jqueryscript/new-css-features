@@ -9,6 +9,7 @@ _This document is automatically generated weekly._
 ### at-rules
 
 - [<code>@position-try</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@position-try) (Chrome 125, Firefox 147, Safari 26)
+- [<code>@view-transition</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@view-transition) (Chrome 126, Firefox 162, Safari 18.2)
 
 ### properties
 
@@ -374,6 +375,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total features tracked: 249
+Total features tracked: 250
 
-Last updated: 2026-11-22
+Last updated: 2026-11-29
