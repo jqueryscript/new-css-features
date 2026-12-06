@@ -377,4 +377,4 @@ _This document is automatically generated weekly._
 
 Total features tracked: 250
 
-Last updated: 2026-11-29
+Last updated: 2026-12-06
