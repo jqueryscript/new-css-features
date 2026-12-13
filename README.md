@@ -61,6 +61,7 @@ _This document is automatically generated weekly._
 - [<code>random()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/random) (Chrome 156, Firefox 161, Safari 26.2)
 - [<code>sibling-count()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sibling-count) (Chrome 138, Firefox 154, Safari 26.2)
 - [<code>sibling-index()</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sibling-index) (Chrome 138, Firefox 154, Safari 26.2)
+- [<code>&lt;text-edge&gt;</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/text-edge) (Chrome 133, Firefox 154, Safari 18.2)
 - [<code>&lt;timeline-range-name&gt;</code>](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/timeline-range-name) (Chrome 119, Firefox 159, Safari 26)
 
 ## 2025
@@ -375,6 +376,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total features tracked: 250
+Total features tracked: 251
 
-Last updated: 2026-12-06
+Last updated: 2026-12-13
